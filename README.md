@@ -1,4 +1,4 @@
-# Spotify Music Recommandation AI App by ***Soorya Parthiban***
+# Spotify Music Recommandation AI App 
 
 ***An innovative AI-App to predict whether one likes or dislikes a song using Spotify's Music API Data***
 
@@ -17,7 +17,13 @@
 ![Cick Here](https://github.com/drdataSpp/ML-App7-Spotify-Music-Recommender-API/blob/master/Music-Recommender-App.gif)
 
 ## Dataset Link
-[Please click here](https://www.kaggle.com/bricevergnou/spotify-recommendation)
+Link for dataset: [Please click here](https://www.kaggle.com/bricevergnou/spotify-recommendation)
+
+
+## Clone me 
+```bash
+git clone https://github.com/virensasalu/Spotify_music_recommender.git
+```
 
 ## Data Definition
 
